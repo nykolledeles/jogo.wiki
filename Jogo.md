@@ -1,0 +1,2 @@
+O jogo se chama batalha naval, até 5 pessoas podem jogar, ele consiste em pegar recursos em ilhas de desafios, invadir ilhas dos participantes adversários e lutar com os donos das ilhas.
+Foi muito legal fazer este trabalho pois foi algo novo.
